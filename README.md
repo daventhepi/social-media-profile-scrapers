@@ -66,6 +66,15 @@
     python instagram.py -h
     ```
     Note: Pinterest, Medium and Twitter script doesn't need browser. Just use it like ```python pinterest.py username```
+
+## Phone Intelligence (Abstract API)
+
+Looks up a phone number with [Abstract Phone Intelligence](https://docs.abstractapi.com/api/phone-intelligence). Set your key in the shell environment (never commit it):
+```
+export ABSTRACT_PHONE_INTELLIGENCE_API_KEY=your_key_here
+python phone_intelligence.py +14152007986
+```
+Fields the API does not return come back as `null`. Tests (mocked, no network): `python -m unittest test_phone_intelligence`
     Github reads the GitHub REST API directly (```python github.py username```); a browser is only started as a fallback for the yearly-contribution count (skip it with ```--no-contributions```).
 ## Tech
 
